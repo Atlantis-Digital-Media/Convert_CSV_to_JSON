@@ -1,0 +1,23 @@
+{
+  "name": "csv-to-json",
+  "version": "1.0.0",
+  "description": "Converts spreadsheets saved in the CSV format to JSON",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Atlantis-Digital-Media/Convert_CSV_to_JSON.git"
+  },
+  "keywords": [
+    "CSV",
+    "JSON"
+  ],
+  "author": "Will Dexter",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/Atlantis-Digital-Media/Convert_CSV_to_JSON/issues"
+  },
+  "homepage": "https://github.com/Atlantis-Digital-Media/Convert_CSV_to_JSON#readme"
+}

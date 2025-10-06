@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Text Converter</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="app.js"></script>
+</head>
+<body>
+    <h1>Convert a spreadsheet saved as CSV text file to JSON</h1>
+    <input type="file" name="select-file-button" id="selectFileButton" accept="text/plain"/>
+    <dialog id="dialogueBox">
+        <form id="userForm">
+            <div id="xButtonDiv">
+                <button type="button" id="redXButton">X</button>
+            </div>
+
+            <div id="titleDiv">
+                <span>Column</span>
+                <span># Entries / Cell</span>
+                <span>Data Type</span>
+            </div>
+
+            <div id="contentDiv">
+                <div id="labelDiv" class="inputDiv"></div>
+                <div id="entriesDiv" class="inputDiv"></div>
+                <div id="dataDiv" class="inputDiv"></div>
+            </div>
+
+            <p id="numberOfRowsText"></p>
+            
+            <fieldset class="lineItem">
+                <legend>File Save Options</legend>
+                
+                <div class="lineItem">
+                    <input type="text" name="file-name-input" placeholder="Input file name" />
+                </div>   
+            </fieldset>
+            
+            <div id="buttonDiv">
+                <input type="submit" value="Create JSON file">
+            </div>
+        </form>
+    </dialog>
+</body>
+</html>

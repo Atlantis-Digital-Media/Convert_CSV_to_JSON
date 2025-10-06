@@ -1,0 +1,52 @@
+/* Default light theme */
+body {
+background-color: white;
+color: black;
+}
+
+/* Dark theme */
+@media (prefers-color-scheme: dark) {
+body {
+background-color: black;
+color: white;
+}
+}
+
+#dialogueBox{
+    background-color: lightgray;
+}
+
+#xButtonDiv{
+    display: flex;
+    justify-content: right;
+}
+
+#redXButton{
+    background-color: red;
+}
+
+#titleDiv{
+    border-bottom: 2px solid black;
+    display: flex;
+    justify-content: space-between;
+}
+
+#contentDiv{
+    display: flex;
+    justify-content: space-between;
+    margin: 5px 0px 0px 0px;
+}
+
+#labelDiv{
+    margin: 5px 0px 0px 0px;
+}
+
+.inputDiv{
+    margin: 0px 0px 5px 0px;
+}
+
+#buttonDiv{
+    display: flex;
+    justify-content: center;
+    margin: 5px 0px 0px 0px;
+}
